@@ -1,0 +1,9 @@
+GitMaster is published here as an independently written implementation for
+recovering files from exposed .git/ directories, including packfile-backed
+repositories.
+
+It was developed to achieve similar recovery goals without reusing upstream
+source files from projects that do not clearly grant redistribution rights.
+
+Please perform your own legal review before public redistribution or commercial
+use.
